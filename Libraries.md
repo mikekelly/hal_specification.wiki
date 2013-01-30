@@ -3,6 +3,7 @@ Ruby
 * [Frenetic](https://github.com/dlindahl/frenetic)
 * [Hyperclient](http://codegram.github.com/hyperclient/)
 * [halidator](https://github.com/deathbob/halidator)
+* [hactor](https://github.com/mikekelly/hactor)
 
 Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
