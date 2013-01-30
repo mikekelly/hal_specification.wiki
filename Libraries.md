@@ -4,6 +4,11 @@ Ruby
 * [Hyperclient](http://codegram.github.com/hyperclient/)
 * [halidator](https://github.com/deathbob/halidator)
 
+Python
+* [PythonHAL](https://github.com/cdent/PythonHAL)
+* [Dougrain](https://github.com/wharris/dougrain/)
+* [hal-python](https://github.com/exhuma/hal-python)
+
 Javascript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
 
