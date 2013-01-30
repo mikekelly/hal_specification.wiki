@@ -1,3 +1,3 @@
-### [Libraries](Libraries)
+### [[Libraries]]
 
-### [APIs that use HAL](APIs)
+### [[APIs that use HAL|APIs]]
