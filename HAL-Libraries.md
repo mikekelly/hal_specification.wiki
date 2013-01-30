@@ -1,0 +1,34 @@
+Ruby
+* [ROAR](https://github.com/apotonick/roar/blob/master/lib/roar/representer/json/hal.rb)
+* [Frenetic](https://github.com/dlindahl/frenetic)
+* [Hyperclient](http://codegram.github.com/hyperclient/)
+* [halidator](https://github.com/deathbob/halidator)
+
+Javascript
+* [backbone.hal](https://github.com/mikekelly/backbone.hal)
+
+PHP
+* [Zircote Hal](https://github.com/zircote/Hal)
+* [Nocarrier\Hal](https://github.com/blongden/hal)
+
+C#
+* [Tavis.Hal](https://github.com/tavis-software/hal)
+* [halclient](https://github.com/ecomfi/halclient)
+* [WCF Media Type Formatter](https://bitbucket.org/smichelotti/hal-media-type)
+
+Java
+* [halbuilder-java](http://gotohal.net/)
+
+Scala
+* [halbuilder-scala](http://gotohal.net/)
+
+Objective-C
+* [HyperBek](https://bitbucket.org/dcutting/hyperbek)
+
+Eiffel
+* [Eiffel HAL](https://github.com/jvelilla/HAL)
+
+Tools
+* [HAL Browser](https://github.com/mikekelly/hal-browser)
+* [JSON Schema](https://github.com/DaveJS/dave.schema.json)
+* [Example/Test Documents](https://github.com/HalBuilder/halbuilder-test-resources/tree/develop/src/main/resources)
