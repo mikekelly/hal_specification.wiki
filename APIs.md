@@ -1,4 +1,4 @@
-* [FoxyCart](https://api.wowzerapp.com/docs)
+* [FoxyCart](http://wiki.foxycart.com/)
 * [Wowzer](https://api.wowzerapp.com/docs)
 * [haltalk](http://haltalk.herokuapp.com/explorer/hal_browser.html#/)
 
