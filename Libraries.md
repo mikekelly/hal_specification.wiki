@@ -5,6 +5,7 @@ Ruby
 * [halidator](https://github.com/deathbob/halidator)
 * [halibut](https://github.com/locks/halibut)
 * [hactor](https://github.com/mikekelly/hactor)
+* [HyperResource](https://github.com/gamache/hyperresource)
 
 Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
