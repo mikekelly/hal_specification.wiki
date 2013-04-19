@@ -36,6 +36,9 @@ Objective-C
 Eiffel
 * [Eiffel HAL](https://github.com/jvelilla/HAL)
 
+Clojure
+* [halresource](https://github.com/cndreisbach/halresource)
+
 Tools
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
