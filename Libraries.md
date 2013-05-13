@@ -14,6 +14,10 @@ Python
 
 Javascript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
+* [halbert](https://npmjs.org/package/halbert)
+* [halberd](https://npmjs.org/package/halberd)
+* [JS HAL](https://npmjs.org/package/hal)
+* [hyperagent.js](http://weluse.github.io/hyperagent/)
 
 PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
