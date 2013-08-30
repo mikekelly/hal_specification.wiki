@@ -36,6 +36,7 @@ Scala
 
 Objective-C
 * [HyperBek](https://bitbucket.org/dcutting/hyperbek)
+* [ObjectiveHAL](http://github.com/ObjectiveHAL/ObjectiveHAL/)
 
 Eiffel
 * [Eiffel HAL](https://github.com/jvelilla/HAL)
