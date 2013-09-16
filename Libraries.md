@@ -11,6 +11,7 @@ Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
 * [Dougrain](https://github.com/wharris/dougrain/)
 * [hal-python](https://github.com/exhuma/hal-python)
+* [REST Navigator](https://github.com/deontologician/rest_navigator)
 
 Javascript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
