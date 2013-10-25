@@ -19,6 +19,7 @@ Javascript
 * [halberd](https://npmjs.org/package/halberd)
 * [JS HAL](https://npmjs.org/package/hal)
 * [hyperagent.js](http://weluse.github.io/hyperagent/)
+* [Traverson](https://npmjs.org/package/traverson)
 
 PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
