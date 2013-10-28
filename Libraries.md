@@ -20,6 +20,7 @@ Javascript
 * [JS HAL](https://npmjs.org/package/hal)
 * [hyperagent.js](http://weluse.github.io/hyperagent/)
 * [Traverson](https://npmjs.org/package/traverson)
+* [Ember.js Data HAL Adapter](https://github.com/locks/ember-data-hal-adapter)
 
 PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
