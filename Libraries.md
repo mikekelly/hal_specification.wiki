@@ -6,6 +6,7 @@ Ruby
 * [halibut](https://github.com/locks/halibut)
 * [hactor](https://github.com/mikekelly/hactor)
 * [HyperResource](https://github.com/gamache/hyperresource)
+* [Jsonite](https://github.com/barrelage/jsonite)
 
 Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
