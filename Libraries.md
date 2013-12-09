@@ -49,6 +49,9 @@ Eiffel
 Clojure
 * [halresource](https://github.com/cndreisbach/halresource)
 
+Go
+* [halgo](https://github.com/jagregory/halgo)
+
 Tools
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
