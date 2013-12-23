@@ -32,6 +32,7 @@ C#
 * [Tavis.Hal](https://github.com/tavis-software/hal)
 * [halclient](https://github.com/ecomfi/halclient)
 * [WCF Media Type Formatter](https://bitbucket.org/smichelotti/hal-media-type)
+* [WebApi.Hal] (https://github.com/JakeGinnivan/WebApi.Hal)
 
 Java
 * [halbuilder-java](http://gotohal.net/)
