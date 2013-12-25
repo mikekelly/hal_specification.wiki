@@ -27,6 +27,7 @@ PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
 * [Nocarrier\Hal](https://github.com/blongden/hal)
 * [Level3 Resource](https://github.com/level3php/resource)
+* [Hateoas](https://github.com/willdurand/Hateoas)
 
 C#
 * [Tavis.Hal](https://github.com/tavis-software/hal)
