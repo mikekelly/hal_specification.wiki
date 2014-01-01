@@ -37,6 +37,7 @@ C#
 
 Java
 * [halbuilder-java](http://gotohal.net/)
+* [Spring HATEOAS](https://github.com/spring-projects/spring-hateoas#enablehypermediasupport)
 
 Scala
 * [halbuilder-scala](http://gotohal.net/)
