@@ -7,6 +7,7 @@ Ruby
 * [hactor](https://github.com/mikekelly/hactor)
 * [HyperResource](https://github.com/gamache/hyperresource)
 * [Jsonite](https://github.com/barrelage/jsonite)
+* [Yaks Serializers](https://github.com/plexus/yaks)
 
 Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
