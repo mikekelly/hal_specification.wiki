@@ -1,5 +1,5 @@
 * [FoxyCart](http://wiki.foxycart.com/)
-* [haltalk](http://haltalk.herokuapp.com/explorer/browser.html#/)
+* [haltalk](http://haltalk.herokuapp.com/explorer/browser.html)
 * [Audrey](http://audreydemo.aws.af.cm/hal-browser/)
 * [University of Oxford / Mobile Oxford](http://api.m.ox.ac.uk/)
 
