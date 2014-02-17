@@ -8,6 +8,7 @@ Ruby
 * [HyperResource](https://github.com/gamache/hyperresource)
 * [Jsonite](https://github.com/barrelage/jsonite)
 * [Yaks Serializers](https://github.com/plexus/yaks)
+* [HalClient](http://github.com/pezra/hal-client)
 
 Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
