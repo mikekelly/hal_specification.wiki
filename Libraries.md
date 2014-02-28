@@ -1,4 +1,4 @@
-Ruby
+## Ruby
 * [ROAR](https://github.com/apotonick/roar/blob/master/lib/roar/representer/json/hal.rb)
 * [Frenetic](https://github.com/dlindahl/frenetic)
 * [Hyperclient](http://codegram.github.com/hyperclient/)
@@ -10,13 +10,13 @@ Ruby
 * [Yaks Serializers](https://github.com/plexus/yaks)
 * [HalClient](http://github.com/pezra/hal-client)
 
-Python
+## Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
 * [Dougrain](https://github.com/wharris/dougrain/)
 * [hal-python](https://github.com/exhuma/hal-python)
 * [REST Navigator](https://github.com/deontologician/rest_navigator)
 
-Javascript
+## JavaScript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
 * [halbert](https://npmjs.org/package/halbert)
 * [halberd](https://npmjs.org/package/halberd)
@@ -25,40 +25,40 @@ Javascript
 * [Traverson](https://npmjs.org/package/traverson)
 * [Ember.js Data HAL Adapter](https://github.com/locks/ember-data-hal-adapter)
 
-PHP
+## PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
 * [Nocarrier\Hal](https://github.com/blongden/hal)
 * [Level3 Resource](https://github.com/level3php/resource)
 * [Hateoas](https://github.com/willdurand/Hateoas)
 
-C#
+## C#
 * [Tavis.Hal](https://github.com/tavis-software/hal)
 * [halclient](https://github.com/ecomfi/halclient)
 * [WCF Media Type Formatter](https://bitbucket.org/smichelotti/hal-media-type)
 * [WebApi.Hal] (https://github.com/JakeGinnivan/WebApi.Hal)
 
-Java
+## Java
 * [halbuilder-java](http://gotohal.net/)
 * [Spring HATEOAS](https://github.com/spring-projects/spring-hateoas#enablehypermediasupport)
 * [halarious](http://www.halarious.ch)
 
-Scala
+## Scala
 * [halbuilder-scala](http://gotohal.net/)
 
-Objective-C
+## Objective-C
 * [HyperBek](https://bitbucket.org/dcutting/hyperbek)
 * [ObjectiveHAL](http://github.com/ObjectiveHAL/ObjectiveHAL/)
 
-Eiffel
+## Eiffel
 * [Eiffel HAL](https://github.com/jvelilla/HAL)
 
-Clojure
+## Clojure
 * [halresource](https://github.com/cndreisbach/halresource)
 
-Go
+## Go
 * [halgo](https://github.com/jagregory/halgo)
 
-Tools
+## Tools
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
 * [Example/Test Documents](https://github.com/HalBuilder/halbuilder-test-resources/tree/develop/src/main/resources)
