@@ -26,6 +26,7 @@
 * [Ember.js Data HAL Adapter](https://github.com/locks/ember-data-hal-adapter)
 * [HALSON](https://github.com/seznam/halson)
 * [hal-body](https://github.com/seznam/hal-body)
+* [koa-hal](https://github.com/seznam/koa-hal)
 
 ## PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
