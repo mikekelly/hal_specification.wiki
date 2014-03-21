@@ -25,8 +25,8 @@
 * [Traverson](https://npmjs.org/package/traverson)
 * [Ember.js Data HAL Adapter](https://github.com/locks/ember-data-hal-adapter)
 * [HALSON](https://github.com/seznam/halson)
-* [hal-body](https://github.com/seznam/hal-body)
-* [koa-hal](https://github.com/seznam/koa-hal)
+* [hal-body](https://www.npmjs.org/package/hal-body)
+* [koa-hal](https://www.npmjs.org/package/koa-hal)
 
 ## PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
