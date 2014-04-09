@@ -27,6 +27,7 @@
 * [HALSON](https://github.com/seznam/halson)
 * [hal-body](https://www.npmjs.org/package/hal-body)
 * [koa-hal](https://www.npmjs.org/package/koa-hal)
+* [angular-hal](https://github.com/LuvDaSun/angular-hal)
 
 ## PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
