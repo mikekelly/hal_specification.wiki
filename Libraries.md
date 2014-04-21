@@ -35,7 +35,7 @@
 * [Level3 Resource](https://github.com/level3php/resource)
 * [Hateoas](https://github.com/willdurand/Hateoas)
 
-## C#
+## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
 * [halclient](https://github.com/ecomfi/halclient)
 * [WCF Media Type Formatter](https://bitbucket.org/smichelotti/hal-media-type)
