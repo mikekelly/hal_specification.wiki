@@ -63,6 +63,9 @@
 ## Go
 * [halgo](https://github.com/jagregory/halgo)
 
+## Rust
+* [rust-hal](https://github.com/hjr3/rust-hal)
+
 ## Tools
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
