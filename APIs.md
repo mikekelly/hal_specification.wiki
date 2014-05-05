@@ -1,3 +1,4 @@
+* [Amazon AppStream](http://docs.aws.amazon.com/appstream/latest/developerguide/rest-api.html#rest-api-hal)
 * [FoxyCart](http://wiki.foxycart.com/)
 * [haltalk](http://haltalk.herokuapp.com/explorer/browser.html)
 * [Audrey](http://audreydemo.aws.af.cm/hal-browser/)
