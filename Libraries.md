@@ -28,6 +28,7 @@
 * [hal-body](https://www.npmjs.org/package/hal-body)
 * [koa-hal](https://www.npmjs.org/package/koa-hal)
 * [angular-hal](https://github.com/LuvDaSun/angular-hal)
+* [halacious for node/hapi](https://www.npmjs.org/package/halacious)
 
 ## PHP
 * [Zircote Hal](https://github.com/zircote/Hal)
