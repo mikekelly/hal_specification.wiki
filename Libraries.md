@@ -47,6 +47,7 @@
 * [halbuilder-java](http://gotohal.net/)
 * [Spring HATEOAS](https://github.com/spring-projects/spring-hateoas#enablehypermediasupport)
 * [halarious](http://www.halarious.ch)
+* [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
 
 ## Scala
 * [halbuilder-scala](http://gotohal.net/)
