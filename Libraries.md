@@ -35,6 +35,7 @@
 * [Nocarrier\Hal](https://github.com/blongden/hal)
 * [Level3 Resource](https://github.com/level3php/resource)
 * [Hateoas](https://github.com/willdurand/Hateoas)
+* [Ekino\Hal](https://github.com/ekino/php-hal-client)
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
