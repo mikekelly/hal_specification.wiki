@@ -3,6 +3,7 @@
 * [haltalk](http://haltalk.herokuapp.com/explorer/browser.html)
 * [Audrey](http://audreydemo.aws.af.cm/hal-browser/)
 * [University of Oxford / Mobile Oxford](http://api.m.ox.ac.uk/)
+* [Clarify API](https://developer.clarify.io/docs/)
 
 Open Source Projects
 * [MultiBit Merchant](https://github.com/gary-rowe/MultiBitMerchant)
