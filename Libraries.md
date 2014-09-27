@@ -55,6 +55,7 @@
 
 ## Objective-C
 * [HyperBek](https://bitbucket.org/dcutting/hyperbek)
+* [Mantle-HAL](https://github.com/simonrice/Mantle-HAL)
 * [ObjectiveHAL](http://github.com/ObjectiveHAL/ObjectiveHAL/)
 
 ## Eiffel
