@@ -4,7 +4,7 @@
 * [Audrey](http://audreydemo.aws.af.cm/hal-browser/)
 * [University of Oxford / Mobile Oxford](http://api.m.ox.ac.uk/)
 * [Clarify API](https://developer.clarify.io/docs/)
-* [Artsy API](https://developers.artsy.net/docs)
+* [Artsy API](https://developers.artsy.net)
 
 Open Source Projects
 * [MultiBit Merchant](https://github.com/gary-rowe/MultiBitMerchant)
