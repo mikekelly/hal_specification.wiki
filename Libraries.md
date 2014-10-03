@@ -43,6 +43,7 @@
 * [WCF Media Type Formatter](https://bitbucket.org/smichelotti/hal-media-type)
 * [WebApi.Hal] (https://github.com/JakeGinnivan/WebApi.Hal)
 * [HalClient.Net](https://github.com/wis3guy/HalClient.Net "A library that simplifies interaction with API's that respond with the application\hal+json media type")
+* [PointW.WebApi.ResourceModel](https://github.com/biscuit314/PointW.WebApi.ResourceModel "Model resources without thinking about media type, configure formatters, including HAL, separately (plus more media types coming soon)")
 
 ## Java
 * [halbuilder-java](http://gotohal.net/)
