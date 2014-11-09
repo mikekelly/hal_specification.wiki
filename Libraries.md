@@ -7,7 +7,7 @@
 * [hactor](https://github.com/mikekelly/hactor)
 * [HyperResource](https://github.com/gamache/hyperresource)
 * [Jsonite](https://github.com/barrelage/jsonite)
-* [Yaks Serializers](https://github.com/plexus/yaks)
+* [Yaks](https://github.com/plexus/yaks)
 * [HalClient](http://github.com/pezra/hal-client)
 
 ## Python
