@@ -31,11 +31,11 @@
 * [halacious for node/hapi](https://www.npmjs.org/package/halacious)
 
 ## PHP
-* [Zircote Hal](https://github.com/zircote/Hal)
-* [Nocarrier\Hal](https://github.com/blongden/hal)
-* [Level3 Resource](https://github.com/level3php/resource)
-* [Hateoas](https://github.com/willdurand/Hateoas)
-* [Ekino\Hal](https://github.com/ekino/php-hal-client)
+* [Zircote Hal](https://github.com/zircote/Hal) : Generate HAL Resources
+* [Nocarrier\Hal](https://github.com/blongden/hal) : Generate HAL Resources
+* [Level3 Resource](https://github.com/level3php/resource) : Generate and Consume HAL Resources 
+* [Hateoas](https://github.com/willdurand/Hateoas) : Generate HAL Resources
+* [Ekino\HalClient](https://github.com/ekino/php-hal-client) : Client to HAL API
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
