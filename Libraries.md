@@ -48,7 +48,7 @@
 * [Nancy.Hal](https://github.com/danbarua/Nancy.Hal "Adds Hal+Json support to Nancy")
 
 ## Java
-* [halbuilder-java](https://github.com/HalBuilder)
+* [halbuilder-java](http://www.gotohal.net/)
 * [Spring HATEOAS](https://github.com/spring-projects/spring-hateoas#enablehypermediasupport)
 * [halarious](http://www.halarious.ch)
 * [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
