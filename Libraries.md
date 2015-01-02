@@ -9,6 +9,7 @@
 * [Jsonite](https://github.com/barrelage/jsonite)
 * [Yaks](https://github.com/plexus/yaks)
 * [HalClient](http://github.com/pezra/hal-client)
+* [Oat](https://github.com/ismasan/oat)
 
 ## Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
