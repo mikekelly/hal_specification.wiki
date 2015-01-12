@@ -57,6 +57,9 @@
 ## Scala
 * [halbuilder-scala](http://gotohal.net/)
 
+## Swift
+* [Representor](https://github.com/the-hypermedia-project/representor-swift)
+
 ## Objective-C
 * [HyperBek](https://bitbucket.org/dcutting/hyperbek)
 * [Mantle-HAL](https://github.com/simonrice/Mantle-HAL)
