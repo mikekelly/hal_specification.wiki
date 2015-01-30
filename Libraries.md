@@ -1,5 +1,5 @@
 ## Ruby
-* [ROAR](https://github.com/apotonick/roar/blob/master/lib/roar/representer/json/hal.rb)
+* [ROAR](https://github.com/apotonick/roar/blob/master/lib/roar/json/hal.rb)
 * [Frenetic](https://github.com/dlindahl/frenetic)
 * [Hyperclient](http://codegram.github.com/hyperclient/)
 * [halidator](https://github.com/deathbob/halidator)
