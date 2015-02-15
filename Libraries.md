@@ -34,6 +34,7 @@
 * [halacious for node/hapi](https://www.npmjs.org/package/halacious)
 
 ## PHP
+* [Stormsys\SimpleHal](https://github.com/Stormsys/SimpleHal) : easy to use PHP library for consuming Hal API's (Hal Client)
 * [Zircote Hal](https://github.com/zircote/Hal) : Generate HAL Resources
 * [Nocarrier\Hal](https://github.com/blongden/hal) : Generate HAL Resources
 * [Level3 Resource](https://github.com/level3php/resource) : Generate and Consume HAL Resources 
