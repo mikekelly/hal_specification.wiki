@@ -14,6 +14,7 @@
 
 ## Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
+* [Cetacean](https://github.com/benhamill/cetacean-python#readme)
 * [Dougrain](https://github.com/wharris/dougrain/)
 * [hal-python](https://github.com/exhuma/hal-python)
 * [REST Navigator](https://github.com/deontologician/rest_navigator)
