@@ -1,5 +1,6 @@
 ## Ruby
 * [ROAR](https://github.com/apotonick/roar/blob/master/lib/roar/json/hal.rb)
+* [Cetacean](https://github.com/benhamill/cetacean#readme)
 * [Frenetic](https://github.com/dlindahl/frenetic)
 * [Hyperclient](http://codegram.github.com/hyperclient/)
 * [halidator](https://github.com/deathbob/halidator)
