@@ -19,6 +19,7 @@
 * [hal-python](https://github.com/exhuma/hal-python)
 * [REST Navigator](https://github.com/deontologician/rest_navigator)
 * [Representor](https://github.com/the-hypermedia-project/representor-python)
+* [rivr-rest](http://github.com/rivrproject/rivr-rest) - Library for building REST APIs
 
 ## JavaScript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
