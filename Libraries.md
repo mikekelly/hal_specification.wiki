@@ -43,6 +43,7 @@
 * [Level3 Resource](https://github.com/level3php/resource) : Generate and Consume HAL Resources 
 * [Hateoas](https://github.com/willdurand/Hateoas) : Generate HAL Resources
 * [Ekino\HalClient](https://github.com/ekino/php-hal-client) : Client to HAL API
+* [TomPHP\HalClient](https://github.com/tomphp/hal-client) : Client for Navigating HAL APIs
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
