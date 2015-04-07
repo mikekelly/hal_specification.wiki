@@ -11,6 +11,7 @@
 * [Yaks](https://github.com/plexus/yaks)
 * [HalClient](http://github.com/pezra/hal-client)
 * [Oat](https://github.com/ismasan/oat)
+* [Halogen](https://github.com/mode/halogen)
 
 ## Python
 * [PythonHAL](https://github.com/cdent/PythonHAL)
