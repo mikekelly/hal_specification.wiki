@@ -27,6 +27,7 @@
 * [halbert](https://npmjs.org/package/halbert)
 * [halberd](https://npmjs.org/package/halberd)
 * [JS HAL](https://npmjs.org/package/hal)
+* [hateoas-client](https://npmjs.com/package/hateoas-client)
 * [hyperagent.js](http://weluse.github.io/hyperagent/)
 * [Traverson](https://npmjs.org/package/traverson)
 * [Ember.js Data HAL Adapter](https://github.com/locks/ember-data-hal-adapter)
