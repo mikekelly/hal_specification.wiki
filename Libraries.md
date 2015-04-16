@@ -55,6 +55,7 @@
 * [HalClient.Net](https://github.com/wis3guy/HalClient.Net "A library that simplifies interaction with API's that respond with the application\hal+json media type")
 * [PointW.WebApi.ResourceModel](https://github.com/biscuit314/PointW.WebApi.ResourceModel "Model resources without thinking about media type, configure formatters, including HAL, separately (plus more media types coming soon)")
 * [Nancy.Hal](https://github.com/danbarua/Nancy.Hal "Adds Hal+Json support to Nancy")
+* [HalKit](https://github.com/viagogo/HalKit)
 
 ## Java
 * [halbuilder-java](http://www.gotohal.net/)
