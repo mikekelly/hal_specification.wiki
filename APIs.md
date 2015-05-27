@@ -5,10 +5,10 @@
 * [University of Oxford / Mobile Oxford](http://api.m.ox.ac.uk/)
 * [Clarify API](https://developer.clarify.io/docs/)
 * [Artsy API](https://developers.artsy.net)
+* [Go About trip planning API](https://apidocs.goabout.com)
 
 Open Source Projects
 * [MultiBit Merchant](https://github.com/gary-rowe/MultiBitMerchant)
 
 Products & Services
 * https://smxemail.com/ & https://smxcloud.com/
-* https://apidocs.goabout.com
