@@ -24,6 +24,7 @@
 
 ## JavaScript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
+* [backbone.hateoas](https://github.com/RePoChO/Backbone.HATEOAS)
 * [halbert](https://npmjs.org/package/halbert)
 * [halberd](https://npmjs.org/package/halberd)
 * [JS HAL](https://npmjs.org/package/hal)
