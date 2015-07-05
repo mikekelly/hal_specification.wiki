@@ -84,6 +84,7 @@
 
 ## Go
 * [halgo](https://github.com/jagregory/halgo)
+* [hal](https://github.com/nvellon/hal)
 
 ## Rust
 * [rust-hal](https://github.com/hjr3/rust-hal)
