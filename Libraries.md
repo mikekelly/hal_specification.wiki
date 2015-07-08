@@ -14,6 +14,7 @@
 * [Halogen](https://github.com/mode/halogen)
 
 ## Python
+* [ripozo](https://github.com/vertical-knowledge/ripozo)
 * [PythonHAL](https://github.com/cdent/PythonHAL)
 * [Cetacean](https://github.com/benhamill/cetacean-python#readme)
 * [Dougrain](https://github.com/wharris/dougrain/)
