@@ -42,6 +42,7 @@
 * [halacious for node/hapi](https://www.npmjs.org/package/halacious)
 
 ## PHP
+* [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer): Fully featured HAL client. Get, Create, Update, and Delete resources.
 * [Stormsys\SimpleHal](https://github.com/Stormsys/SimpleHal) : easy to use PHP library for consuming Hal API's (Hal Client)
 * [Zircote Hal](https://github.com/zircote/Hal) : Generate HAL Resources
 * [Nocarrier\Hal](https://github.com/blongden/hal) : Generate HAL Resources
