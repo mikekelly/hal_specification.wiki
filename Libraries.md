@@ -51,6 +51,7 @@
 * [Hateoas](https://github.com/willdurand/Hateoas) : Generate HAL Resources
 * [Ekino\HalClient](https://github.com/ekino/php-hal-client) : Client to HAL API
 * [TomPHP\HalClient](https://github.com/tomphp/hal-client) : Client for Navigating HAL APIs
+* [HalJsonTransformer](https://github.com/nilportugues/hal-json-transformer): Given an object and a mapping, generate a HAL Resource
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
