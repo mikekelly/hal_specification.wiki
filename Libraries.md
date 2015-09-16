@@ -62,6 +62,7 @@
 * [PointW.WebApi.ResourceModel](https://github.com/biscuit314/PointW.WebApi.ResourceModel "Model resources without thinking about media type, configure formatters, including HAL, separately (plus more media types coming soon)")
 * [Nancy.Hal](https://github.com/danbarua/Nancy.Hal "Adds Hal+Json support to Nancy")
 * [HalKit](https://github.com/viagogo/HalKit)
+* [Halcyon](https://github.com/CareerHub/Halcyon)
 
 ## Java
 * [halbuilder-java](http://www.gotohal.net/)
