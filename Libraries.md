@@ -75,6 +75,7 @@
 
 ## Swift
 * [Representor](https://github.com/the-hypermedia-project/representor-swift)
+* [Hyperdrive](https://github.com/the-hypermedia-project/Hyperdrive)
 
 ## Objective-C
 * [HyperBek](https://bitbucket.org/dcutting/hyperbek)
