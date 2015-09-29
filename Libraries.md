@@ -84,7 +84,7 @@
 * [ObjectiveHAL](http://github.com/ObjectiveHAL/ObjectiveHAL/)
 
 ## Eiffel
-* [Eiffel HAL](https://github.com/jvelilla/HAL)
+* [Eiffel HAL](https://github.com/EiffelWebFramework/HAL)
 
 ## Clojure
 * [halresource](https://github.com/cndreisbach/halresource)
