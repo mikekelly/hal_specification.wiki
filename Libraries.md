@@ -53,6 +53,7 @@
 * [Ekino\HalClient](https://github.com/ekino/php-hal-client) : Client to HAL API
 * [TomPHP\HalClient](https://github.com/tomphp/hal-client) : Client for Navigating HAL APIs
 * [HalJsonTransformer](https://github.com/nilportugues/hal-json-transformer): Given an object and a mapping, generate a HAL Resource
+* [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php): An HTTP client implementing HAL
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
@@ -70,6 +71,7 @@
 * [Spring HATEOAS](https://github.com/spring-projects/spring-hateoas#enablehypermediasupport)
 * [halarious](http://www.halarious.ch)
 * [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
+* [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java): An HTTP client implementing HAL
 
 ## Scala
 * [halbuilder-scala](http://gotohal.net/)
