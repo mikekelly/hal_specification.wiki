@@ -42,6 +42,7 @@
 * [angular-hy-res](https://github.com/petejohanson/angular-hy-res)
 * [halacious for node/hapi](https://www.npmjs.org/package/halacious)
 * [rest.js (from the cujo toolkit)](https://github.com/cujojs/rest)
+* [angular-hypermedia](https://github.com/jcassee/angular-hypermedia)
 
 ## PHP
 * [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer): Fully featured HAL client. Get, Create, Update, and Delete resources.
