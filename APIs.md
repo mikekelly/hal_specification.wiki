@@ -6,6 +6,7 @@
 * [Clarify API](https://developer.clarify.io/docs/)
 * [Artsy API](https://developers.artsy.net)
 * [Go About trip planning API](https://apidocs.goabout.com)
+* [viagogo API](http://developer.viagogo.net/)
 
 Open Source Projects
 * [MultiBit Merchant](https://github.com/gary-rowe/MultiBitMerchant)
