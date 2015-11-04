@@ -55,6 +55,7 @@
 * [TomPHP\HalClient](https://github.com/tomphp/hal-client) : Client for Navigating HAL APIs
 * [HalJsonTransformer](https://github.com/nilportugues/hal-json-transformer): Given an object and a mapping, generate a HAL Resource
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php): An HTTP client implementing HAL
+* [Jsor\HalClient](https://github.com/jsor/hal-client): A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
