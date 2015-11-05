@@ -7,6 +7,7 @@
 * [Artsy API](https://developers.artsy.net)
 * [Go About trip planning API](https://apidocs.goabout.com)
 * [viagogo API](http://developer.viagogo.net/)
+* [SlimPay](https://api-sandbox.slimpay.net/)
 
 Open Source Projects
 * [MultiBit Merchant](https://github.com/gary-rowe/MultiBitMerchant)
