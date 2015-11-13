@@ -23,6 +23,7 @@
 * [Representor](https://github.com/the-hypermedia-project/representor-python)
 * [rivr-rest](http://github.com/rivrproject/rivr-rest) - Library for building REST APIs
 * [Flask-HAL](https://pypi.python.org/pypi/Flask-HAL) - Flask Web Framework Extension
+* [halogen](https://pypi.python.org/pypi/halogen) - Python HAL generation/parsing library
 
 ## JavaScript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
