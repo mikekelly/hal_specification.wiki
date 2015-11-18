@@ -12,6 +12,7 @@
 Open Source Projects
 * [MultiBit Merchant](https://github.com/gary-rowe/MultiBitMerchant)
 * [RESTHeart](http://restheart.org) - The WebApi for MongoDB
+* [Open Supporter Data Interface](http://opensupporter.org/)
 
 Products & Services
 * https://smxemail.com/ & https://smxcloud.com/
