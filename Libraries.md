@@ -70,11 +70,11 @@
 * [Halcyon](https://github.com/visualeyes/halcyon)
 
 ## Java
+* [hate](https://github.com/blackdoor/hate)
 * [halbuilder-java](http://www.gotohal.net/)
 * [Spring HATEOAS](https://github.com/spring-projects/spring-hateoas#enablehypermediasupport)
 * [halarious](http://www.halarious.ch)
 * [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
-* [hate](https://github.com/blackdoor/hate)
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java): An HTTP client implementing HAL
 
 ## Scala
