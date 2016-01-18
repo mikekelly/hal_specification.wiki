@@ -68,6 +68,7 @@
 * [Nancy.Hal](https://github.com/danbarua/Nancy.Hal "Adds Hal+Json support to Nancy")
 * [HalKit](https://github.com/viagogo/HalKit)
 * [Halcyon](https://github.com/visualeyes/halcyon)
+* [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient): A lightweight fluent .NET client for navigating and consuming HAL APIs.
 
 ## Java
 * [hate](https://github.com/blackdoor/hate)
