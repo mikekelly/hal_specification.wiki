@@ -109,4 +109,4 @@
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
 * [Example/Test Documents](https://github.com/HalBuilder/halbuilder-test-resources/tree/develop/src/main/resources)
-* [Command line client](http://www.coreapi.org/tools-and-resources/command-line-client/) - Core API command line library. Supports various hypermedia, including HAL.
+* [Command line client](http://www.coreapi.org/tools-and-resources/command-line-client/) - Core API command line client. Supports various hypermedia, including HAL.
