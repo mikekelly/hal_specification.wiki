@@ -24,6 +24,7 @@
 * [rivr-rest](http://github.com/rivrproject/rivr-rest) - Library for building REST APIs
 * [Flask-HAL](https://pypi.python.org/pypi/Flask-HAL) - Flask Web Framework Extension
 * [halogen](https://pypi.python.org/pypi/halogen) - Python HAL generation/parsing library
+* [coreapi](http://www.coreapi.org/specification/encoding/#hal-encoding) - HAL client library & HAL generation.
 
 ## JavaScript
 * [backbone.hal](https://github.com/mikekelly/backbone.hal)
@@ -108,3 +109,4 @@
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
 * [Example/Test Documents](https://github.com/HalBuilder/halbuilder-test-resources/tree/develop/src/main/resources)
+* [Command line client](http://www.coreapi.org/tools-and-resources/command-line-client/) - Core API command line library. Supports various hypermedia, including HAL.
