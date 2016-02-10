@@ -105,6 +105,10 @@
 ## Rust
 * [rust-hal](https://github.com/hjr3/rust-hal)
 
+## Elixir
+
+* [exhal](https://github.com/pezra/exhal)
+
 ## Tools
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
