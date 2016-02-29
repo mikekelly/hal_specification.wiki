@@ -78,7 +78,7 @@
 * [halarious](http://www.halarious.ch)
 * [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java): An HTTP client implementing HAL
-* [Dropwizard] (http://katharsis.io/)
+* [katharsis] (http://katharsis.io/)
 
 ## Scala
 * [halbuilder-scala](http://gotohal.net/)
