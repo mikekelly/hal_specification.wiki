@@ -102,6 +102,7 @@
 ## Go
 * [halgo](https://github.com/jagregory/halgo)
 * [hal](https://github.com/nvellon/hal)
+* [go2hal](https://github.com/pmoule/go2hal)
 
 ## Rust
 * [rust-hal](https://github.com/hjr3/rust-hal)
