@@ -88,6 +88,7 @@
 * [Representor](https://github.com/the-hypermedia-project/representor-swift)
 * [Hyperdrive](https://github.com/the-hypermedia-project/Hyperdrive)
 * [HypertextApplicationLanguage](https://github.com/royratcliffe/HypertextApplicationLanguage)
+* [SwiftyTraverson](https://github.com/smoope/SwiftyTraverson)
 
 ## Objective-C
 * [HyperBek](https://bitbucket.org/dcutting/hyperbek)
