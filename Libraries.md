@@ -85,6 +85,7 @@
 
 ## Scala
 * [halbuilder-scala](http://gotohal.net/)
+* [akka-http-hal](https://github.com/marcuslange/akka-http-hal)
 
 ## Swift
 * [Representor](https://github.com/the-hypermedia-project/representor-swift)
