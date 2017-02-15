@@ -82,6 +82,7 @@
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java): An HTTP client implementing HAL
 * [katharsis] (http://katharsis.io/)
 * [jackson-dataformat-hal](https://github.com/Nykredit/jackson-dataformat-hal): A Jackson data format extension to support serializing and deserialing HAL formatted JSON
+* [edison-hal](https://github.com/otto-de/edison-hal) Library for client- and server-side support of HAL APIs.
 
 ## Scala
 * [halbuilder-scala](http://gotohal.net/)
