@@ -60,6 +60,7 @@
 * [HAL+JSON & HAL+XML Transformer](https://github.com/nilportugues/hal-transformer): Given an object and a mapping, generate a HAL Resource
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php): An HTTP client implementing HAL
 * [Jsor\HalClient](https://github.com/jsor/hal-client): A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
+* [https://github.com/nilportugues/php-hal] HAL+JSON & HAL+XML API transformers.
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
