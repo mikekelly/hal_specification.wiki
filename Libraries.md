@@ -59,6 +59,7 @@
 * [TomPHP\HalClient](https://github.com/tomphp/hal-client) : Client for Navigating HAL APIs
 * [NilPortugues\HAL Transformer](https://github.com/nilportugues/hal-transformer): Given an object and a mapping, generate a HAL+JSON or HAL+XML Resource.
 * [NilPortugues\Symfony\HalJsonBundle](https://github.com/nilportugues/symfony-hal-json): Generate HAL+JSON resources using Symfony 2 and Symfony 3 frameworks.
+* [NilPortugues\Laravel5\HalJson](https://github.com/nilportugues/laravel5-hal-json): Generate HAL+JSON resources using Laravel 5.
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php): An HTTP client implementing HAL
 * [Jsor\HalClient](https://github.com/jsor/hal-client): A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
 
