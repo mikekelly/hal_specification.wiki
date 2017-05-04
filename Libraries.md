@@ -57,10 +57,12 @@
 * [Hateoas](https://github.com/willdurand/Hateoas) : Generate HAL Resources
 * [Ekino\HalClient](https://github.com/ekino/php-hal-client) : Client to HAL API
 * [TomPHP\HalClient](https://github.com/tomphp/hal-client) : Client for Navigating HAL APIs
-* [HAL+JSON & HAL+XML Transformer](https://github.com/nilportugues/hal-transformer): Given an object and a mapping, generate a HAL Resource
+* [NilPortugues\HAL Transformer](https://github.com/nilportugues/hal-transformer): Given an object and a mapping, generate a HAL+JSON or HAL+XML Resource.
+* [NilPortugues\Symfony\HalJsonBundle](https://github.com/nilportugues/symfony-hal-json): Generate HAL+JSON resources using Symfony 2 and Symfony 3 frameworks.
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php): An HTTP client implementing HAL
 * [Jsor\HalClient](https://github.com/jsor/hal-client): A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
-* [NilPortugues\HAL Transformers](https://github.com/nilportugues/php-hal) HAL+JSON & HAL+XML API transformers.
+
+
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
