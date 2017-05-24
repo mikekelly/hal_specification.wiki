@@ -84,7 +84,7 @@
 * [halarious](http://www.halarious.ch)
 * [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java): An HTTP client implementing HAL
-* [katharsis] (http://katharsis.io/)
+* [katharsis](http://katharsis.io/): HATEOAS for Java based on JSON API standard
 * [jackson-dataformat-hal](https://github.com/Nykredit/jackson-dataformat-hal): A Jackson data format extension to support serializing and deserialing HAL formatted JSON
 * [edison-hal](https://github.com/otto-de/edison-hal) Library for client- and server-side support of HAL APIs.
 
