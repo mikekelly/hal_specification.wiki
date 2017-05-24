@@ -49,33 +49,31 @@
 * [hybind](http://lbovet.github.io/hybind/)
 
 ## PHP
-* [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer): Fully featured HAL client. Get, Create, Update, and Delete resources.
-* [Stormsys\SimpleHal](https://github.com/Stormsys/SimpleHal) : easy to use PHP library for consuming Hal API's (Hal Client)
-* [Zircote Hal](https://github.com/zircote/Hal) : Generate HAL Resources
-* [Nocarrier\Hal](https://github.com/blongden/hal) : Generate HAL Resources
-* [Level3 Resource](https://github.com/level3php/resource) : Generate and Consume HAL Resources 
-* [Hateoas](https://github.com/willdurand/Hateoas) : Generate HAL Resources
-* [Ekino\HalClient](https://github.com/ekino/php-hal-client) : Client to HAL API
-* [TomPHP\HalClient](https://github.com/tomphp/hal-client) : Client for Navigating HAL APIs
-* [NilPortugues\HAL Transformer](https://github.com/nilportugues/hal-transformer): Given an object and a mapping, generate a HAL+JSON or HAL+XML Resource.
-* [NilPortugues\Symfony\HalJsonBundle](https://github.com/nilportugues/symfony-hal-json): Generate HAL+JSON resources using Symfony 2 and Symfony 3 frameworks.
-* [NilPortugues\Laravel5\HalJson](https://github.com/nilportugues/laravel5-hal-json): Generate HAL+JSON resources using Laravel 5.
-* [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php): An HTTP client implementing HAL
-* [Jsor\HalClient](https://github.com/jsor/hal-client): A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
-
-
+* [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer) - Fully featured HAL client. Get, Create, Update, and Delete resources.
+* [Stormsys\SimpleHal](https://github.com/Stormsys/SimpleHal) - Easy to use PHP library for consuming Hal API's (Hal Client)
+* [Zircote Hal](https://github.com/zircote/Hal) - Generate HAL Resources
+* [Nocarrier\Hal](https://github.com/blongden/hal) - Generate HAL Resources
+* [Level3 Resource](https://github.com/level3php/resource) - Generate and Consume HAL Resources 
+* [Hateoas](https://github.com/willdurand/Hateoas) - Generate HAL Resources
+* [Ekino\HalClient](https://github.com/ekino/php-hal-client) - Client to HAL API
+* [TomPHP\HalClient](https://github.com/tomphp/hal-client) - Client for Navigating HAL APIs
+* [NilPortugues\HAL Transformer](https://github.com/nilportugues/hal-transformer) - Given an object and a mapping, generate a HAL+JSON or HAL+XML Resource.
+* [NilPortugues\Symfony\HalJsonBundle](https://github.com/nilportugues/symfony-hal-json) - Generate HAL+JSON resources using Symfony 2 and Symfony 3 frameworks.
+* [NilPortugues\Laravel5\HalJson](https://github.com/nilportugues/laravel5-hal-json) - Generate HAL+JSON resources using Laravel 5.
+* [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php) - An HTTP client implementing HAL
+* [Jsor\HalClient](https://github.com/jsor/hal-client) - A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
 * [halclient](https://github.com/ecomfi/halclient)
 * [WCF Media Type Formatter](https://bitbucket.org/smichelotti/hal-media-type)
-* [WebApi.Hal] (https://github.com/JakeGinnivan/WebApi.Hal)
-* [HalClient.Net](https://github.com/wis3guy/HalClient.Net "A library that simplifies interaction with API's that respond with the application\hal+json media type")
-* [PointW.WebApi.ResourceModel](https://github.com/biscuit314/PointW.WebApi.ResourceModel "Model resources without thinking about media type, configure formatters, including HAL, separately (plus more media types coming soon)")
-* [Nancy.Hal](https://github.com/danbarua/Nancy.Hal "Adds Hal+Json support to Nancy")
+* [WebApi.Hal](https://github.com/JakeGinnivan/WebApi.Hal)
+* [HalClient.Net](https://github.com/wis3guy/HalClient.Net) - A library that simplifies interaction with API's that respond with the application\hal+json media type.
+* [PointW.WebApi.ResourceModel](https://github.com/biscuit314/PointW.WebApi.ResourceModel) - Model resources without thinking about media type, configure formatters, including HAL, separately (plus more media types coming soon).
+* [Nancy.Hal](https://github.com/danbarua/Nancy.Hal) - Adds HAL+JSON support to Nancy.
 * [HalKit](https://github.com/viagogo/HalKit)
 * [Halcyon](https://github.com/visualeyes/halcyon)
-* [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient): A lightweight fluent .NET client for navigating and consuming HAL APIs.
+* [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient) - A lightweight fluent .NET client for navigating and consuming HAL APIs.
 
 ## Java
 * [hate](https://github.com/blackdoor/hate)
@@ -83,10 +81,10 @@
 * [Spring HATEOAS](http://docs.spring.io/spring-hateoas/docs/current/reference/html/#configuration.at-enable)
 * [halarious](http://www.halarious.ch)
 * [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
-* [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java): An HTTP client implementing HAL
-* [katharsis](http://katharsis.io/): HATEOAS for Java based on JSON API standard
-* [jackson-dataformat-hal](https://github.com/Nykredit/jackson-dataformat-hal): A Jackson data format extension to support serializing and deserialing HAL formatted JSON
-* [edison-hal](https://github.com/otto-de/edison-hal) Library for client- and server-side support of HAL APIs.
+* [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java) - An HTTP client implementing HAL
+* [katharsis](http://katharsis.io/) - HATEOAS for Java based on JSON API standard
+* [jackson-dataformat-hal](https://github.com/Nykredit/jackson-dataformat-hal) - A Jackson data format extension to support serializing and deserialing HAL formatted JSON.
+* [edison-hal](https://github.com/otto-de/edison-hal) - Library for client- and server-side support of HAL APIs.
 
 ## Scala
 * [halbuilder-scala](http://gotohal.net/)
