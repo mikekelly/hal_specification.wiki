@@ -76,19 +76,19 @@
 * [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient) - A lightweight fluent .NET client for navigating and consuming HAL APIs.
 
 ## Java
-* [hate](https://github.com/blackdoor/hate)
-* [halbuilder-java](http://www.gotohal.net/)
-* [Spring HATEOAS](http://docs.spring.io/spring-hateoas/docs/current/reference/html/#configuration.at-enable)
-* [halarious](http://www.halarious.ch)
-* [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress)
-* [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-java) - An HTTP client implementing HAL
-* [katharsis](http://katharsis.io/) - HATEOAS for Java based on JSON API standard
+* [hate](https://github.com/blackdoor/hate) - HATEOAS with HAL for Java by serializing your Java models into HAL JSON.
+* [halbuilder-java](http://www.gotohal.net/) - Design and consume reusable and navigable REST APIs.
+* [Spring HATEOAS](http://docs.spring.io/spring-hateoas/docs/current/reference/html/#configuration.at-enable) - Enable `ResourceSupport` subtypes to be rendered according to the specification of various hypermedia representations types incl. HAL.
+* [halarious](https://github.com/surech/halarious) - Serialize and deserialize Java classes to JSON following the HAL specification using annotations; library is based on GSON.
+* [HyperExpress-HAL](https://github.com/RestExpress/HyperExpress) - Add hypermedia links to your domain models or DTOs before serializing them to clients.
+* [hapiclient](https://github.com/SlimPay/hapiclient-java) - An HTTP client implementing HAL.
+* [katharsis](http://katharsis.io/) - Add an additional layer on top of RESTful endpoint to provide HATEOAS for Java based on JSON API standard.
 * [jackson-dataformat-hal](https://github.com/Nykredit/jackson-dataformat-hal) - A Jackson data format extension to support serializing and deserialing HAL formatted JSON.
 * [edison-hal](https://github.com/otto-de/edison-hal) - Library for client- and server-side support of HAL APIs.
 
 ## Scala
-* [halbuilder-scala](http://gotohal.net/)
-* [akka-http-hal](https://github.com/marcuslange/akka-http-hal)
+* [halbuilder-scala](https://github.com/HalBuilder/halbuilder-scala) - Scala extensions for [HalBuilder](https://github.com/HalBuilder/).
+* [akka-http-hal](https://github.com/marcuslange/akka-http-hal) - HAL Specification support library for [akka-http](https://github.com/akka/akka-http).
 
 ## Swift
 * [Representor](https://github.com/the-hypermedia-project/representor-swift)
