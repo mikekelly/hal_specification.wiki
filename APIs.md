@@ -1,3 +1,4 @@
+* [ParkWhiz](http://developer.parkwhiz.com/v4/)
 * [Amazon AppStream](http://docs.aws.amazon.com/appstream/latest/developerguide/rest-api.html#rest-api-hal)
 * [FoxyCart](http://wiki.foxycart.com/)
 * [haltalk](http://haltalk.herokuapp.com/explorer/browser.html)
