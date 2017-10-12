@@ -76,6 +76,7 @@
 * [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient) - A lightweight fluent .NET client for navigating and consuming HAL APIs.
 
 ## Java
+* [edison-hal](https://github.com/otto-de/edison-hal) - Library for client- and server-side support of HAL APIs including support for curies and deeply nested embedded items. Includes a 'Traverson' to traverse a graph of hal+json resources.
 * [hate](https://github.com/blackdoor/hate) - HATEOAS with HAL for Java by serializing your Java models into HAL JSON.
 * [halbuilder-java](http://www.gotohal.net/) - Design and consume reusable and navigable REST APIs.
 * [Spring HATEOAS](http://docs.spring.io/spring-hateoas/docs/current/reference/html/#configuration.at-enable) - Enable `ResourceSupport` subtypes to be rendered according to the specification of various hypermedia representations types incl. HAL.
@@ -84,7 +85,6 @@
 * [hapiclient](https://github.com/SlimPay/hapiclient-java) - An HTTP client implementing HAL.
 * [katharsis](http://katharsis.io/) - Add an additional layer on top of RESTful endpoint to provide HATEOAS for Java based on JSON API standard.
 * [jackson-dataformat-hal](https://github.com/Nykredit/jackson-dataformat-hal) - A Jackson data format extension to support serializing and deserialing HAL formatted JSON.
-* [edison-hal](https://github.com/otto-de/edison-hal) - Library for client- and server-side support of HAL APIs.
 
 ## Scala
 * [halbuilder-scala](https://github.com/HalBuilder/halbuilder-scala) - Scala extensions for [HalBuilder](https://github.com/HalBuilder/).
