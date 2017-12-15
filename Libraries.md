@@ -85,7 +85,7 @@
 * [hapiclient](https://github.com/SlimPay/hapiclient-java) - An HTTP client implementing HAL.
 * [katharsis](http://katharsis.io/) - Add an additional layer on top of RESTful endpoint to provide HATEOAS for Java based on JSON API standard.
 * [jackson-dataformat-hal](https://github.com/openapi-tools/jackson-dataformat-hal) - A Jackson data format extension to support serializing and deserialing HAL formatted JSON.
-* [swagger-hal](https://github.com/openapi-tools/swagger-hal) - A module for Swagger to generate correct a correct OpenAPI specification when using the [jackson-dataformat-hal](https://github.com/openapi-tools/jackson-dataformat-hal) extension.
+* [swagger-hal](https://github.com/openapi-tools/swagger-hal) - A module for Swagger to generate a correct OpenAPI specification when using the [jackson-dataformat-hal](https://github.com/openapi-tools/jackson-dataformat-hal) extension.
 * [Bowman](https://github.com/BlackPepperSoftware/bowman) - A model-mapping HAL client with transparent link traversal.
 
 ## Scala
