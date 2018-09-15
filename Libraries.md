@@ -47,6 +47,8 @@
 * [rest.js (from the cujo toolkit)](https://github.com/cujojs/rest)
 * [angular-hypermedia](https://github.com/jcassee/angular-hypermedia)
 * [hybind](http://lbovet.github.io/hybind/)
+* [Ketting](https://github.com/evert/ketting) - A simple typescript HAL client for browsers and node.js
+* [hal-browser](https://github.com/evert/hal-browser) - A middleware for API servers to turn HAL resources into pretty HTML UI's.
 
 ## PHP
 * [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer) - Fully featured HAL client. Get, Create, Update, and Delete resources.
