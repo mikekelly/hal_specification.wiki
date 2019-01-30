@@ -64,6 +64,7 @@
 * [NilPortugues\Laravel5\HalJson](https://github.com/nilportugues/laravel5-hal-json) - Generate HAL+JSON resources using Laravel 5.
 * [SlimPay\hapiclient](https://github.com/SlimPay/hapiclient-php) - An HTTP client implementing HAL
 * [Jsor\HalClient](https://github.com/jsor/hal-client) - A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
+* [MKHAL](https://github.com/Mo0812/MKHal) - HAL generator and object realization of specification
 
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
