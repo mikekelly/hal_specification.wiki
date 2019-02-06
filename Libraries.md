@@ -90,6 +90,7 @@
 * [jackson-dataformat-hal](https://github.com/openapi-tools/jackson-dataformat-hal) - A Jackson data format extension to support serializing and deserialing HAL formatted JSON.
 * [swagger-hal](https://github.com/openapi-tools/swagger-hal) - A module for Swagger to generate a correct OpenAPI specification when using the [jackson-dataformat-hal](https://github.com/openapi-tools/jackson-dataformat-hal) extension.
 * [Bowman](https://github.com/BlackPepperSoftware/bowman) - A model-mapping HAL client with transparent link traversal.
+* [halo](https://github.com/wromijn/halo) - A library for building HAL representations that does not use automatic mapping and annotations, but takes a functional approach. 
 
 ## Scala
 * [halbuilder-scala](https://github.com/HalBuilder/halbuilder-scala) - Scala extensions for [HalBuilder](https://github.com/HalBuilder/).
