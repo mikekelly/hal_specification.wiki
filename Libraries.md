@@ -66,6 +66,9 @@
 * [Jsor\HalClient](https://github.com/jsor/hal-client) - A lightweight client for consuming and manipulating Hypertext Application Language (HAL) resources
 * [MKHAL](https://github.com/Mo0812/MKHal) - HAL generator and object realization of specification
 
+## Hack
+* [Ytake\Hhypermedia](https://github.com/ytake/hhypermedia) - Hypertext Application Language for HHVM/Hack / Generate HAL Resources
+
 ## C-Sharp
 * [Tavis.Hal](https://github.com/tavis-software/hal)
 * [halclient](https://github.com/ecomfi/halclient)
