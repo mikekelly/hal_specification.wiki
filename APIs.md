@@ -9,6 +9,7 @@
 * [Go About trip planning API](https://apidocs.goabout.com)
 * [viagogo API](http://developer.viagogo.net/)
 * [SlimPay](https://api-sandbox.slimpay.net/)
+* [DXC Developer Central](https://developer.dxc.com/api)
 
 Open Source Projects
 * [MultiBit Merchant](https://github.com/gary-rowe/MultiBitMerchant)
