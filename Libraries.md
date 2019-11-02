@@ -13,6 +13,9 @@
 * [HalClient](http://github.com/pezra/hal-client)
 * [Oat](https://github.com/ismasan/oat)
 * [Halogen](https://github.com/mode/halogen)
+* [HALPresenter](https://github.com/sammyhenningsson/hal_presenter)
+* [ShafClient](https://github.com/sammyhenningsson/shaf_client)
+* [Shaf](https://github.com/sammyhenningsson/shaf)
 
 ## Python
 * [ripozo](https://github.com/vertical-knowledge/ripozo)
