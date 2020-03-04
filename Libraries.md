@@ -53,6 +53,7 @@
 * [Ketting](https://github.com/evert/ketting) - A simple typescript HAL client for browsers and node.js
 * [hal-browser](https://github.com/evert/hal-browser) - A middleware for API servers to turn HAL resources into pretty HTML UI's.
 * [halboy](https://github.com/jimmythompson/halboy.js)
+* [ngx-hal](https://github.com/infinum/ngx-hal)
 
 ## PHP
 * [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer) - Fully featured HAL client. Get, Create, Update, and Delete resources.
