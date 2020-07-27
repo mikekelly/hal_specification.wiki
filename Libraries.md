@@ -86,6 +86,9 @@
 * [Halcyon](https://github.com/visualeyes/halcyon)
 * [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient) - A lightweight fluent .NET client for navigating and consuming HAL APIs.
 
+## Kotlin
+* [HALSpeL](https://github.com/C06A/HALSpeL) - The wrapper around Fuel library to expose as HAL Resources.
+
 ## Java
 * [edison-hal](https://github.com/otto-de/edison-hal) - Library for client- and server-side support of HAL APIs including support for curies and deeply nested embedded items. Includes a 'Traverson' to traverse a graph of hal+json resources.
 * [hate](https://github.com/blackdoor/hate) - HATEOAS with HAL for Java by serializing your Java models into HAL JSON.
@@ -98,7 +101,8 @@
 * [jackson-dataformat-hal](https://github.com/openapi-tools/jackson-dataformat-hal) - A Jackson data format extension to support serializing and deserialing HAL formatted JSON.
 * [swagger-hal](https://github.com/openapi-tools/swagger-hal) - A module for Swagger to generate a correct OpenAPI specification when using the [jackson-dataformat-hal](https://github.com/openapi-tools/jackson-dataformat-hal) extension.
 * [Bowman](https://github.com/BlackPepperSoftware/bowman) - A model-mapping HAL client with transparent link traversal.
-* [halo](https://github.com/wromijn/halo) - A library for building HAL representations that does not use automatic mapping and annotations, but takes a functional approach. 
+* [halo](https://github.com/wromijn/halo) - A library for building HAL representations that does not use automatic mapping and annotations, but takes a functional approach.
+* [HALSpeL](https://github.com/C06A/HALSpeL) - The Kotlin wrapper around Fuel library to expose as HAL Resources. It can be used from Java without overhead (samples included)
 
 ## Scala
 * [halbuilder-scala](https://github.com/HalBuilder/halbuilder-scala) - Scala extensions for [HalBuilder](https://github.com/HalBuilder/).
@@ -130,8 +134,10 @@
 * [rust-hal](https://github.com/hjr3/rust-hal)
 
 ## Elixir
-
 * [exhal](https://github.com/pezra/exhal)
+
+## Groovy
+* [HALSpeL](https://github.com/C06A/HALSpeL) - The Kotlin wrapper around Fuel library to expose as HAL Resources. It can be used from Groovy (samples included)
 
 ## Tools
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
