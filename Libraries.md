@@ -54,6 +54,7 @@
 * [hal-browser](https://github.com/evert/hal-browser) - A middleware for API servers to turn HAL resources into pretty HTML UI's.
 * [halboy](https://github.com/jimmythompson/halboy.js)
 * [ngx-hal](https://github.com/infinum/ngx-hal) - Angular datastore library with HAL support
+* [simple-hal-client](https://github.com/beuss/simple-hal-client) - A simple typescript HAL(-FORMS) client built on top of Request API.
 
 ## PHP
 * [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer) - Fully featured HAL client. Get, Create, Update, and Delete resources.
