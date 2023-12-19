@@ -55,6 +55,8 @@
 * [halboy](https://github.com/jimmythompson/halboy.js)
 * [ngx-hal](https://github.com/infinum/ngx-hal) - Angular datastore library with HAL support
 * [simple-hal-client](https://github.com/beuss/simple-hal-client) - A simple typescript HAL(-FORMS) client built on top of Request API.
+* [ngx-hal-client](https://www.npmjs.com/package/@wertzui/ngx-hal-client) - [GitHub](https://github.com/wertzui/HAL) - An Angular client to consume HAL and HAL-Forms APIs.
+* [ngx-restworld-client](https://www.npmjs.com/package/@wertzui/ngx-restworld-client) - [GitHub](https://github.com/wertzui/RESTworld) - An Angular client to interact with a RESTworld API using HAL and HAL-Forms.
 
 ## PHP
 * [jmeyering\hal-explorer](https://github.com/Jmeyering/hal-explorer) - Fully featured HAL client. Get, Create, Update, and Delete resources.
@@ -86,6 +88,8 @@
 * [HalKit](https://github.com/viagogo/HalKit)
 * [Halcyon](https://github.com/visualeyes/halcyon)
 * [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient) - A lightweight fluent .NET client for navigating and consuming HAL APIs.
+* [HAL](https://github.com/wertzui/HAL) - Allows working with HAL in ASP.Net Core as server and offers a client to interact with a HAL API too.
+* [RESTworld](https://github.com/wertzui/RESTworld) - Builds on HAL to offer easy to use CRUD style APIs and clients to use these APIs.
 
 ## Kotlin
 * [HALSpeL](https://github.com/C06A/HALSpeL) - The wrapper around Fuel library to expose as HAL Resources.
