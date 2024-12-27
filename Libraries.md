@@ -144,6 +144,9 @@
 ## Groovy
 * [HALSpeL](https://github.com/C06A/HALSpeL) - The Kotlin wrapper around Fuel library to expose as HAL Resources. It can be used from Groovy (samples included)
 
+## Haskell
+* [servant-hateoas](https://github.com/bruderj15/servant-hateoas)
+
 ## Tools
 * [HAL Browser](https://github.com/mikekelly/hal-browser)
 * [JSON Schema](https://github.com/DaveJS/dave.schema.json)
