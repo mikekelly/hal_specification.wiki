@@ -1,1 +1,0 @@
-## hola mis queridos un saludo cordial a todos, gracias por vuestro apoyo, aquí estamos luchando por nuestro a pjetevbo y vamos mejorando poco a poco gracias 🙏🫂💐🤍🤍🤍💜♥️
