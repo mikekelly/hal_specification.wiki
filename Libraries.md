@@ -1,1 +1,1 @@
-/www.okx.com/docs-v5/en/#ov
+https://api.w3.org/affiliations/G.mashrsa
