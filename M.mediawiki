@@ -1,1 +1,0 @@
-https://github.com/mikekelly/hal_specification.wiki.git
