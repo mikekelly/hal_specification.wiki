@@ -1,1 +1,0 @@
-https://api.w3.org/affiliations/G.mashrsa
